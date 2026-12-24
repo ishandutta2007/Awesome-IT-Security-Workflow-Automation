@@ -69,46 +69,46 @@ The global **IT & Enterprise Workflow Automation** market is valued at **$26B–
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable fair-code workflow automation platform widely adopted for IT and security automation with 400+ integrations, webhook triggers, custom Python/JS code nodes, and AI agents.
 
-- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Apache-2.0 declarative YAML workflow and event-driven orchestrator with a built-in low-code UI and hundreds of plugins for cloud infrastructure, security scans, and data pipelines.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   MIT-licensed open-source no-code business and IT automation platform (Zapier alternative) featuring a clean visual builder, TypeScript pieces, and AI workflow nodes.
 
-- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Apache-2.0 flow-based programming tool for wiring together hardware devices, APIs, and online services—widely used for lightweight event-driven IT and IoT/security automation.
 
-- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   AGPL-3.0 open-source developer platform turning Python, TypeScript, Go, Bash, and SQL scripts into high-speed DAG runbooks, approval flows, and internal IT self-service UIs.
 
-- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   MIT-licensed open-source AIOps and alert management/automation platform correlating alerts from monitoring and security tools into deduplicated, automated remediation workflows.
 
-- **[StackStorm (`StackStorm/st2`)](https://github.com/StackStorm/st2)** [![GitHub stars](https://img.shields.io/github/stars/StackStorm/st2?style=social&color=white)](https://github.com/StackStorm/st2/stargazers)  
+- **[StackStorm (`StackStorm/st2`)](https://github.com/StackStorm/st2)** [![GitHub_Stars](https://img.shields.io/github/stars/StackStorm/st2?style=social&color=white)](https://github.com/StackStorm/st2/stargazers)  
   Apache-2.0 event-driven automation platform ("IFTTT for Ops") wiring infrastructure sensors and security triggers to automated remediation rules and workflows.
 
-- **[Rundeck Community (`rundeck/rundeck`)](https://github.com/rundeck/rundeck)** [![GitHub stars](https://img.shields.io/github/stars/rundeck/rundeck?style=social&color=white)](https://github.com/rundeck/rundeck/stargazers)  
+- **[Rundeck Community (`rundeck/rundeck`)](https://github.com/rundeck/rundeck)** [![GitHub_Stars](https://img.shields.io/github/stars/rundeck/rundeck?style=social&color=white)](https://github.com/rundeck/rundeck/stargazers)  
   Apache-2.0 open-source runbook automation and job scheduler enabling teams to turn complex CLI/Ansible/Python operational procedures into self-service RBAC-controlled workflows.
 
-- **[IntelOwl (`intelowlproject/IntelOwl`)](https://github.com/intelowlproject/IntelOwl)** [![GitHub stars](https://img.shields.io/github/stars/intelowlproject/IntelOwl?style=social&color=white)](https://github.com/intelowlproject/IntelOwl/stargazers)  
+- **[IntelOwl (`intelowlproject/IntelOwl`)](https://github.com/intelowlproject/IntelOwl)** [![GitHub_Stars](https://img.shields.io/github/stars/intelowlproject/IntelOwl?style=social&color=white)](https://github.com/intelowlproject/IntelOwl/stargazers)  
   AGPL-3.0 open-source threat intelligence and malware analysis solution that automates OSINT and IOC enrichment at scale via a unified API for SOAR pipelines.
 
-- **[Tracecat (`TracecatHQ/tracecat`)](https://github.com/TracecatHQ/tracecat)** [![GitHub stars](https://img.shields.io/github/stars/TracecatHQ/tracecat?style=social&color=white)](https://github.com/TracecatHQ/tracecat/stargazers)  
+- **[Tracecat (`TracecatHQ/tracecat`)](https://github.com/TracecatHQ/tracecat)** [![GitHub_Stars](https://img.shields.io/github/stars/TracecatHQ/tracecat?style=social&color=white)](https://github.com/TracecatHQ/tracecat/stargazers)  
   AGPL-3.0 modern open-source Tines alternative designed for security engineers and IT teams with visual YAML/UI workflows, AI alert enrichment, and case management.
 
-- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
   Scalable open-source Security Incident Response Platform (SIRP) tightly integrated with Cortex analyzers and responders to automate SOC triage and investigation.
 
-- **[Robusta (`robusta-dev/robusta`)](https://github.com/robusta-dev/robusta)** [![GitHub stars](https://img.shields.io/github/stars/robusta-dev/robusta?style=social&color=white)](https://github.com/robusta-dev/robusta/stargazers)  
+- **[Robusta (`robusta-dev/robusta`)](https://github.com/robusta-dev/robusta)** [![GitHub_Stars](https://img.shields.io/github/stars/robusta-dev/robusta?style=social&color=white)](https://github.com/robusta-dev/robusta/stargazers)  
   MIT-licensed open-source Kubernetes observability and automation engine that enriches Prometheus alerts and triggers automated remediation playbooks.
 
-- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle)** [![GitHub_Stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
   AGPL-3.0 open-source SOAR (Security Orchestration, Automation, and Response) platform featuring visual drag-and-drop playbooks, OpenAPI app generation, and deep SIEM/EDR integrations.
 
-- **[DFIR-IRIS (`dfir-iris/iris-web`)](https://github.com/dfir-iris/iris-web)** [![GitHub stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
+- **[DFIR-IRIS (`dfir-iris/iris-web`)](https://github.com/dfir-iris/iris-web)** [![GitHub_Stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
   LGPL-3.0 collaborative incident response platform enabling DFIR and SOC teams to manage cases, IOCs, and automated enrichment hooks.
 
 
@@ -214,3 +214,12 @@ Thank you for exploring this curated list! If you found it helpful, please consi
 ☕ **Buy me a coffee / Sponsor my work:** [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ## ⚠️ Disclaimer
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IT-Security-Workflow-Automation&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IT-Security-Workflow-Automation_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IT-Security-Workflow-Automation_growth.svg">
+  </picture>
+</a>
